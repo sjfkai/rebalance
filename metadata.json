@@ -1,0 +1,5 @@
+{
+  "name": "专业调仓计算器",
+  "description": "专业的投资组合再平衡工具，支持多层级分组、双向百分比调整及智能资金分配。",
+  "requestFramePermissions": []
+}
